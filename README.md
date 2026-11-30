@@ -135,15 +135,12 @@ A backend application for managing bookstore data through RESTful API endpoints.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=huda-ahmed-elsayed&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=huda-ahmed-elsayed&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=huda-ahmed-elsayed&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=huda-ahmed-elsayed&theme=radical&hide_border=true" alt="GitHub Streak" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=huda-ahmed-elsayed&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165"/>
 
 </div>
+
 
 ---
 
