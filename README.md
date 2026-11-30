@@ -2,34 +2,46 @@
 
 # Huda Ahmed
 
-**QA Engineer · Business Analyst · Aspiring AI Engineer**
+### QA Engineer | Business Analyst | Aspiring AI Engineer
 
-*Ensuring software quality today, building intelligent solutions for tomorrow.*
+**From ensuring software quality to building intelligent applications.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huda-ahmed-elsayed/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/huda_ahmed)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:huda.ahmed.elsayed469@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/huda-ahmed-elsayed)
+<br/>
+
+<a href="https://www.linkedin.com/in/huda-ahmed-elsayed/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/huda-ahmed-elsayed">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:huda.ahmed.elsayed469@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.hackerrank.com/profile/huda_ahmed">
+  <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+</a>
 
 </div>
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
-I'm a Computing and Data Science graduate currently working in **Quality Assurance (QA) and Business Analysis (BA)**, with experience in software testing, API testing, test automation, and requirements analysis.
+I'm a **Computing and Data Science graduate** currently working in **Quality Assurance (QA) and Business Analysis (BA)**. My experience includes software testing, API testing, test automation, requirements analysis, and understanding software workflows.
 
-Alongside my current professional role, I'm actively developing my skills in **AI Engineering and Python Backend Development**, exploring Generative AI, LLMs, AI Agents, and building practical AI-powered applications.
+Alongside my current professional work, I'm developing my expertise in **AI Engineering and Python Backend Development**, with a growing focus on Generative AI, Large Language Models (LLMs), AI Agents, and building practical AI-powered applications.
 
-- 💼 Currently working in **QA & Business Analysis**.
-- 🤖 Learning and exploring **AI Engineering, Generative AI, LLMs, and AI Agents**.
-- 🐍 Building hands-on projects with **Python, FastAPI, and backend technologies**.
-- 🔍 Interested in software quality, system analysis, and intelligent automation.
-- 🚀 Focused on continuous learning through practical projects and experimentation.
+I enjoy combining analytical thinking, problem-solving, and hands-on development to create reliable and intelligent software solutions.
+
+- 💼 **Current Focus:** Quality Assurance & Business Analysis.
+- 🤖 **Learning Direction:** AI Engineering, Generative AI, LLMs & Agentic AI.
+- 🐍 **Backend Development:** Python, FastAPI & RESTful APIs.
+- 🔍 **Core Interests:** Software Quality, System Analysis & Intelligent Automation.
+- 🚀 **Approach:** Continuous learning through practical projects and experimentation.
 
 ---
 
-## Tech Stack
+## 🛠️ Technical Skills
 
 ### AI & Backend Development
 
@@ -38,12 +50,12 @@ Alongside my current professional role, I'm actively developing my skills in **A
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
 
-### Software Testing & Automation
+### Software Testing & Quality Assurance
 
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-DB0D33?style=flat&logo=testng&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
@@ -61,16 +73,15 @@ Alongside my current professional role, I'm actively developing my skills in **A
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
-### Databases, Cloud & Tools
+### Databases, Cloud & Development Tools
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MSSQL](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
@@ -80,72 +91,79 @@ Alongside my current professional role, I'm actively developing my skills in **A
 
 ### Frontend & UI/UX
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### 🤖 Autonomous WhatsApp AI Agent for E-Commerce
+### 1. Autonomous WhatsApp AI Agent for E-Commerce
 
-An AI-powered shopping assistant that uses Google Gemini and function calling to interact with an e-commerce backend through WhatsApp.
+An AI-powered conversational shopping assistant that uses Google Gemini and function calling to interact with an e-commerce backend through WhatsApp.
 
-- Multi-tool function calling.
+**Key Features**
+- AI-driven natural language conversations.
+- Multi-tool function calling and tool orchestration.
 - Product discovery and inventory availability checks.
 - Shopping cart and order management.
-- Arabic and English conversations.
-- FastAPI backend integration.
+- Backend integration through REST APIs.
+- Terminal-based conversation simulator.
 
 **Technologies:** Python, Google Gemini, FastAPI, SQLAlchemy, SQLite, Neonize.
 
-[View Repository](https://github.com/huda-ahmed-elsayed/ecommerce-whatsapp-agent)
+[**View Repository →**](https://github.com/huda-ahmed-elsayed/ecommerce-whatsapp-agent)
 
-### 📦 Product Inventory Management API
+### 2. Product Inventory Management API
 
-A RESTful backend application for managing products and inventory using FastAPI and SQLAlchemy.
+A RESTful backend application designed to manage products and inventory through structured API endpoints.
 
+**Key Features**
 - Product CRUD operations.
-- Inventory tracking and low-stock filtering.
-- Price-based product filtering.
-- SQLite database integration.
+- Inventory management and stock tracking.
+- Low-stock filtering.
+- Price-range filtering.
+- Database integration using SQLAlchemy.
 
 **Technologies:** Python, FastAPI, SQLAlchemy, SQLite.
 
-[View Repository](https://github.com/huda-ahmed-elsayed/product-inventory-management-api)
+[**View Repository →**](https://github.com/huda-ahmed-elsayed/product-inventory-management-api)
 
-### 📚 Bookstore Management API
+### 3. Bookstore Management API
 
-A backend application for managing bookstore data through RESTful API endpoints.
+A backend application that provides RESTful endpoints for managing bookstore data.
 
+**Key Features**
 - Book management operations.
-- Data validation and structured responses.
+- Request validation and structured API responses.
 - JSON-based data persistence.
+- Query parameter validation and pagination limits.
 
-**Technologies:** Python, FastAPI, Pydantic.
+**Technologies:** Python, FastAPI, Pydantic, JSON.
 
-[View Repository](https://github.com/huda-ahmed-elsayed/bookstore-management-API)
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=huda-ahmed-elsayed&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="165"/>
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=huda-ahmed-elsayed&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165"/>
-
-</div>
-
+[**View Repository →**](https://github.com/huda-ahmed-elsayed/bookstore-management-API)
 
 ---
 
+## 🎓 Certifications & Professional Development
+
+- CompTIA Security+
+- ISC2 Certified in Cybersecurity (CC)
+- Microsoft & LinkedIn Career Essentials in Cybersecurity
+- AI Assistant Training – ALX
+- Data Engineering – DEPI
+- AI & Statistical Data Analysis – SRTA-City
+- SAS Data Literacy
+
+---
+
 <div align="center">
 
-*Ensuring software quality today, building intelligent solutions for tomorrow.*
+### Thanks for visiting my profile!
+
+**Always learning. Always building. Always improving.**
 
 </div>
