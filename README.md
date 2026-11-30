@@ -1,141 +1,112 @@
- <div align="center">
+<div align="center">
 
 # Huda Ahmed
 
-**QA Engineer · Business Analyst · Aspiring AI Engineer**
+**QA Engineer · Business Analyst · AI Engineering (Python Backend & GenAI)**
 
-*Ensuring software quality today, building intelligent solutions for tomorrow.*
+Alexandria, Egypt
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huda-ahmed-elsayed/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/huda_ahmed)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:huda.ahmed.elsayed469@gmail.com)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/huda_ahmed)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I'm a Computing and Data Science graduate currently working in **Quality Assurance (QA) and Business Analysis (BA)**, with experience in software testing, API testing, test automation, and requirements analysis.
+I test, analyze, and build software. I hold a B.Sc. in Computing and Data Science (Alexandria University) and currently work as a QA Engineer and Business Analyst, where I write requirements, validate software quality, and work with development teams.
 
-Alongside my current professional work, I'm developing my expertise in **AI Engineering and Python Backend Development**, focusing on Generative AI, Large Language Models (LLMs), AI Agents, and building practical AI-powered applications.
+I am moving into AI and backend engineering. I build Python APIs with FastAPI and SQLAlchemy, and LLM-powered applications that call real backend services through function calling.
 
-- 💼 **Current Work:** Quality Assurance & Business Analysis.
-- 🤖 **Learning Focus:** AI Engineering, Generative AI, LLMs & AI Agents.
-- 🐍 **Backend Development:** Python, FastAPI & REST APIs.
-- 🔍 **Interests:** Software Quality, System Analysis & Intelligent Automation.
-- 🚀 **Approach:** Hands-on learning through practical projects and continuous improvement.
+**Current focus**
+- Python backend development: FastAPI, Pydantic, SQLAlchemy, REST API design
+- LLM applications: Google Gemini, function calling, AI agents
+- Next: RAG, Docker, and deployment
+
+**Training**
+- Python & AI Agents Development internship, CodeMZ
+- BHN Academy Germany scholarship (DataCamp)
 
 ---
 
 ## Tech Stack
 
-### AI & Backend Development
-
+**Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+
+**Backend & AI**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat)
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
 
-### Software Testing & Automation
+**Databases, Cloud & Tools**
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
+**Data & Machine Learning**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+
+**Testing & QA**
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-DB0D33?style=flat&logo=testng&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-
-### Data Science & Analytics
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-
-### Programming Languages
-
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-
-### Databases, Cloud & Tools
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MSSQL](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-### Frontend & UI/UX
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-### 🤖 Autonomous WhatsApp AI Agent for E-Commerce
+### [E-Commerce AI Agent](https://github.com/huda-ahmed-elsayed/ecommerce-whatsapp-agent)
 
-An AI-powered conversational shopping assistant that integrates Google Gemini with an e-commerce backend, enabling customers to interact with products, shopping carts, and orders through natural language.
+A conversational shopping agent built on Google Gemini. It answers customer questions in Arabic and English and acts on a FastAPI e-commerce backend through function calling.
 
-**Key Features**
-- Function calling and multi-tool orchestration.
-- Product discovery and inventory availability checks.
-- Shopping cart management and order processing.
-- FastAPI backend integration.
-- Interactive terminal simulator for testing conversations.
+- 10 backend tools covering the catalog, cart, checkout, and order tracking and cancellation
+- Multi-tool execution: one customer message can trigger several tool calls in a single turn
+- Separate conversation session and cart per customer
+- Answers are based on tool results (product, price, stock), not on model guesses
+- Terminal simulator for testing conversations without a phone
+<!-- If the WhatsApp gateway works, add this line:
+- WhatsApp gateway built with Neonize
+-->
 
-**Technologies:** Python, Google Gemini, FastAPI, SQLAlchemy, SQLite, Neonize.
+**Stack:** Python, Google Gemini, FastAPI, SQLAlchemy, SQLite
 
-[**View Repository →**](https://github.com/huda-ahmed-elsayed/ecommerce-whatsapp-agent)
+### [Product Inventory Management API](https://github.com/huda-ahmed-elsayed/product-inventory-management-api)
 
-### 📦 Product Inventory Management API
+A REST API for managing products and stock, with data stored permanently in SQLite through SQLAlchemy.
 
-A RESTful API for managing product information and inventory operations using FastAPI and SQLAlchemy.
+- Full CRUD for products, with Pydantic validation
+- Filters for low stock and price range
+- Data survives server restarts
 
-**Key Features**
-- Product CRUD operations.
-- Inventory and stock tracking.
-- Low-stock product filtering.
-- Price-range filtering.
-- SQLite database integration.
+**Stack:** Python, FastAPI, SQLAlchemy, SQLite
 
-**Technologies:** Python, FastAPI, SQLAlchemy, SQLite.
+### [Bookstore Management API](https://github.com/huda-ahmed-elsayed/bookstore-management-API)
 
-[**View Repository →**](https://github.com/huda-ahmed-elsayed/product-inventory-management-api)
+A REST API for managing a book catalog.
 
-### 📚 Bookstore Management API
+- Full CRUD with validated requests and clear error responses (404, 422)
+- Query parameter validation
+- JSON file persistence
 
-A backend application providing RESTful endpoints for managing bookstore data with structured validation and JSON-based persistence.
-
-**Key Features**
-- Book management operations.
-- Request validation and structured responses.
-- JSON-based data persistence.
-- Query parameter validation.
-
-**Technologies:** Python, FastAPI, Pydantic, JSON.
-
-[**View Repository →**](https://github.com/huda-ahmed-elsayed/bookstore-management-API)
+**Stack:** Python, FastAPI, Pydantic
 
 ---
 
-<div align="center">
+## Contact
 
-*Ensuring software quality today, building intelligent solutions for tomorrow.*
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/huda-ahmed-elsayed/) · [Email](mailto:huda.ahmed.elsayed469@gmail.com)
