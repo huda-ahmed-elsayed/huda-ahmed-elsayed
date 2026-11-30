@@ -22,7 +22,6 @@
 - 🎓 B.Sc. in **Computing and Data Science**, Alexandria University.
 - 🔭 I'm building **Python APIs and LLM-powered agents** with FastAPI, SQLAlchemy, and Google Gemini.
 - 🌱 I'm learning **RAG, AI agent frameworks, Docker, and deployment**.
-- 📚 Training: **CodeMZ** (Python & AI Agents Development internship) and **BHN Academy Germany** scholarship (DataCamp).
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/huda-ahmed-elsayed/) or by [email](mailto:huda.ahmed.elsayed469@gmail.com).
 
 ---
